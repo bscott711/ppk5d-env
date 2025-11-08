@@ -1,0 +1,22 @@
+[project]
+name = "ppk5d"
+version = "0.1.0"
+description = "Discovery HPC environment for ppk5d"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipyfilechooser>=0.6.0",
+    "ipykernel>=7.1.0",
+    "ipympl>=0.9.8",
+    "ipywidgets>=8.1.8",
+    "jupyterlab>=4.4.10",
+    "matplotlib>=3.10.7",
+    "opym",
+    "pypetakit5d",
+    "scikit-image>=0.25.2",
+    "tifffile>=2025.10.16",
+]
+
+[tool.uv.sources]
+pypetakit5d = { path = "../software/PyPetaKit5D/pypetakit5d-1.4.6-py3-none-any.whl" }
+opym = { path = "../software/opym", editable = true }
